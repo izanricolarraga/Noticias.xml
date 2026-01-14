@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Noticias San Fernando</title>
+    <link>https://www.misitioejemplo.com</link>
+    <description>Canal de noticias de la localidad San Fernando de Henares</description>
+    <language>es</language>
+    <item>
+      <title>Primera noticia</title>
+      <link>https://www.misitioejemplo.com/noticia1</link>
+      <description>Esta es la primera noticia del canal RSS.</description>
+      <pubDate>Wed, 14 Jan 2025 09:10:09 +0000</pubDate>
+      <creator>Izan Rico Larraga </creator>
+    </item>
+    <item>
+      <title>Segunda noticia</title>
+      <link>https://www.misitioejemplo.com/noticia2</link>
+      <description>Esta es la segunda noticia del canal RSS.</description>
+      <pubDate>Wed, 14 Jan 2025 11:16:56 +0000</pubDate>
+      <creator>Izan Rico Larraga </creator>
+    </item>
+  </channel>
+</rss>
